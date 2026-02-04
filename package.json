@@ -1,0 +1,12 @@
+{
+  "name": "energygrid-assignment",
+  "private": true,
+  "version": "1.0.0",
+  "description": "EnergyGrid Data Aggregator assignment: mock API + robust client.",
+  "scripts": {
+    "start:mock": "npm --prefix mock-api start",
+    "start:client": "npm --prefix energygrid-client start",
+    "start:all": "node scripts/start-all.js",
+    "install:all": "node scripts/install-all.js"
+  }
+}

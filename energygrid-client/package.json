@@ -1,0 +1,15 @@
+{
+  "name": "energygrid-data-aggregator-client",
+  "version": "1.0.0",
+  "description": "Client app that fetches telemetry for 500 devices from EnergyGrid mock API with strict rate limiting, batching, signing, and retries.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "start:verbose": "node src/index.js --verbose"
+  },
+  "dependencies": {}
+}
